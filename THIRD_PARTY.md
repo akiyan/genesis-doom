@@ -13,7 +13,7 @@ EN / [JP](#jp)
 - [GBADoom](https://github.com/doomhack/GBADoom): ROM-backed data structures and
   GBA-oriented engine work. Original submodule revision:
   `89097b3ff31ac1e1b2cdce9854e49726cfa462bf`; vendored into `port/engine/` in
-  this repository's commit `c983f6c`. See upstream for doomhack and other
+  this repository's commit `73c0a93`. See upstream for doomhack and other
   contributors. Local Genesis modifications remain in this repository.
 
 ## Build and sound driver
@@ -84,7 +84,7 @@ this local cleanup.
 
 - [id Software DOOM](https://github.com/id-Software/DOOM)：元の Doom エンジン。著作権者は id Software / ZeniMax Media。公式リポジトリで GPL v2 の許諾を提供しています。
 - [PrBoom](https://prboom.sourceforge.net/)：Doom / Boom / LxDoom / SDL Doom から続く派生元。既存のファイルヘッダに著作者と GPL v2 以降の表記を保持しています。
-- [GBADoom](https://github.com/doomhack/GBADoom)：ROM 参照型データ構造と GBA 向けエンジンの移植元。元のサブモジュールのリビジョンは `89097b3ff31ac1e1b2cdce9854e49726cfa462bf`。このリポジトリのコミット `c983f6c` で `port/engine/` に取り込みました。doomhack ほかの貢献者は上流を参照してください。Genesis 向けの変更はこのリポジトリで管理しています。
+- [GBADoom](https://github.com/doomhack/GBADoom)：ROM 参照型データ構造と GBA 向けエンジンの移植元。元のサブモジュールのリビジョンは `89097b3ff31ac1e1b2cdce9854e49726cfa462bf`。このリポジトリのコミット `73c0a93` で `port/engine/` に取り込みました。doomhack ほかの貢献者は上流を参照してください。Genesis 向けの変更はこのリポジトリで管理しています。
 
 ## ビルド環境とサウンドドライバ
 
